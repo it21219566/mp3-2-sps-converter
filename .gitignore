@@ -1,0 +1,8 @@
+# Ignore local audio files inside uploads and converted while keeping the folders in Git
+uploads/*
+!uploads/.gitkeep
+
+converted/*
+!converted/.gitkeep
+
+*.sph
